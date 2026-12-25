@@ -14,7 +14,7 @@ Two STM32 boards measure the battery and drive a DC motor, adapting power to the
 Protect the battery: reduce motor power automatically when the charge gets low or critical.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=55fd72e6)
 
 `INA219 (I2C)` → `STM32F407: V, I, P, SOC` → `OK / LOW / CRITICAL` → `STM32F446` → `L298N via TIM1 PWM` → `RPM: FC-33 + TIM2`
 
@@ -47,7 +47,7 @@ Deux cartes STM32 mesurent la batterie et pilotent un moteur, en adaptant la pui
 Protéger la batterie : réduire automatiquement la puissance du moteur quand la charge devient basse ou critique.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=55fd72e6)
 
 `INA219 (I2C)` → `STM32F407: V, I, P, SOC` → `OK / LOW / CRITICAL` → `STM32F446` → `L298N via TIM1 PWM` → `RPM: FC-33 + TIM2`
 
